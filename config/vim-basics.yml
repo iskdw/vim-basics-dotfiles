@@ -1,0 +1,10 @@
+{
+  "target": ".vimrc",
+  "source": ".vimrc",
+  "backup_existing": true,
+  "state_dirs": [
+    ".vim/backup",
+    ".vim/swap",
+    ".vim/undo"
+  ]
+}
